@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HILLHOLD — Four Seasons on One Hill</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101623; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: 1280px; height: 720px; }
+  canvas { display: block; width: 1280px; height: 720px; background: #1a2b1e;
+    image-rendering: auto; border-radius: 6px; }
+  #hint { position: absolute; left: 0; right: 0; bottom: -24px; text-align: center;
+    color: #8fa3b8; font: 12px/1.4 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">HILLHOLD — keyboard + mouse. WASD move &middot; 1&ndash;7 seed &middot; SPACE plant &middot; E water &middot; F harvest &middot; B market &middot; P pause &middot; M mute &middot; R restart</div>
+</div>
+<script src="src/tuning.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/controls.js"></script>
+<script src="src/garden.js"></script>
+<script src="src/draw.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/play.js"></script>
+<script src="src/capture.js"></script>
+</body>
+</html>
